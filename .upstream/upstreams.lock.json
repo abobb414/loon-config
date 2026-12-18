@@ -1,12 +1,12 @@
 {
   "config": "Loon-routing.conf",
-  "generated_at": "2026-12-17T07:19:10Z",
+  "generated_at": "2026-12-18T06:36:39Z",
   "resource_count": 41,
   "resources": [
     {
       "attempts": 1,
       "bytes": 210926,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "application/octet-stream",
       "core": true,
       "etag": "W/\"337ee-3b0211a1fc8e1b80\"",
@@ -15,19 +15,17 @@
       "label": "ipasn-url",
       "last_modified": null,
       "ok": true,
-      "previous_rule_count": null,
-      "previous_sha256": "362bba1a3b6e9daef94a15ae329252ca095dd7ca66d8a02b9da36a69a9a3286a",
       "sha256": "f0569c35c777f7dacdcaed957d107623a508e46f13f92cdf174ed898d71a2bc9",
       "source": "Loyalsoldier/geoip",
       "status": 200,
-      "status_vs_previous": "changed",
+      "status_vs_previous": "unchanged",
       "tls_verified": true,
       "url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/geoip@release/Country-asn.mmdb"
     },
     {
       "attempts": 1,
       "bytes": 7651972,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "application/octet-stream",
       "core": true,
       "etag": "W/\"74c284-0973074d25c8ff97\"",
@@ -36,19 +34,17 @@
       "label": "geoip-url",
       "last_modified": null,
       "ok": true,
-      "previous_rule_count": null,
-      "previous_sha256": "c03dce77031b24ae3fe1aa1c2206cedf8cbbbd0b563002f6e83f71d72a8584aa",
       "sha256": "5f1f154a7e42033876932006ecec6439569d021de000c7e00a6d32a7b7514cd9",
       "source": "Loyalsoldier/geoip",
       "status": 200,
-      "status_vs_previous": "changed",
+      "status_vs_previous": "unchanged",
       "tls_verified": true,
       "url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/geoip@release/Country.mmdb"
     },
     {
       "attempts": 1,
       "bytes": 1320708,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "application/octet-stream",
       "core": true,
       "etag": "\"0x8DF5AAD70D6503A\"",
@@ -67,7 +63,7 @@
     {
       "attempts": 1,
       "bytes": 5464,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -96,7 +92,7 @@
     {
       "attempts": 1,
       "bytes": 551,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "application/octet-stream",
       "core": false,
       "enabled": true,
@@ -121,7 +117,7 @@
     {
       "attempts": 1,
       "bytes": 631927,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "application/octet-stream",
       "core": false,
       "enabled": true,
@@ -147,25 +143,25 @@
     },
     {
       "attempts": 1,
-      "bytes": 7977575,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "bytes": 7990402,
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
-      "etag": "\"d977e0c9da0e2dc40b44139b3effc3743b8b00bdc0aaa3033460a80146f95b38\"",
+      "etag": "\"a568b1f01adc0f1c7fbd96ddedad16a3b350475830494810f69268a769bd14c9\"",
       "gated": false,
       "kind": "rule",
       "label": "AdRules",
       "last_modified": null,
       "ok": true,
       "policy": "REJECT",
-      "previous_rule_count": 227415,
-      "previous_sha256": "9178f4b47464cbb94fef5f041f355e022da3661ae4c0103e5533e3d513331dda",
-      "rule_count": 227775,
+      "previous_rule_count": 227775,
+      "previous_sha256": "371b8d31c218cc26a72a310a3823a86252c61ff12ea1fd78e4bfc0fd89b32aa5",
+      "rule_count": 228158,
       "rule_types": {
-        "DOMAIN-SUFFIX": 227775
+        "DOMAIN-SUFFIX": 228158
       },
-      "sha256": "371b8d31c218cc26a72a310a3823a86252c61ff12ea1fd78e4bfc0fd89b32aa5",
+      "sha256": "077fb4974c6c7955e51145de1c2bf8581d47baa6a60c6c6de8bef0dfc8a9783c",
       "source": "Cats-Team/AdRules",
       "status": 200,
       "status_vs_previous": "changed",
@@ -175,7 +171,7 @@
     {
       "attempts": 1,
       "bytes": 311,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -200,7 +196,7 @@
     {
       "attempts": 1,
       "bytes": 26870,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -228,7 +224,7 @@
     {
       "attempts": 1,
       "bytes": 749,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -253,7 +249,7 @@
     {
       "attempts": 1,
       "bytes": 1468,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -281,7 +277,7 @@
     {
       "attempts": 1,
       "bytes": 766,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -306,7 +302,7 @@
     {
       "attempts": 1,
       "bytes": 324,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -331,7 +327,7 @@
     {
       "attempts": 1,
       "bytes": 4523,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -359,7 +355,7 @@
     {
       "attempts": 1,
       "bytes": 638,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -384,7 +380,7 @@
     {
       "attempts": 1,
       "bytes": 558,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -409,7 +405,7 @@
     {
       "attempts": 1,
       "bytes": 1167,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:36Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -434,7 +430,7 @@
     {
       "attempts": 1,
       "bytes": 3305,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -461,7 +457,7 @@
     {
       "attempts": 1,
       "bytes": 244,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -487,7 +483,7 @@
     {
       "attempts": 1,
       "bytes": 6490,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -515,7 +511,7 @@
     {
       "attempts": 1,
       "bytes": 5565,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -541,7 +537,7 @@
     {
       "attempts": 1,
       "bytes": 1629,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -568,7 +564,7 @@
     {
       "attempts": 1,
       "bytes": 588,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -593,7 +589,7 @@
     {
       "attempts": 1,
       "bytes": 605,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -620,7 +616,7 @@
     {
       "attempts": 1,
       "bytes": 1117,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -646,7 +642,7 @@
     {
       "attempts": 1,
       "bytes": 19792,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -676,7 +672,7 @@
     {
       "attempts": 1,
       "bytes": 1738,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -702,7 +698,7 @@
     {
       "attempts": 1,
       "bytes": 1701,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -727,7 +723,7 @@
     {
       "attempts": 1,
       "bytes": 287,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -753,7 +749,7 @@
     {
       "attempts": 1,
       "bytes": 509,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -779,7 +775,7 @@
     {
       "attempts": 1,
       "bytes": 20536,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -807,7 +803,7 @@
     {
       "attempts": 1,
       "bytes": 40369,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -837,7 +833,7 @@
     {
       "attempts": 1,
       "bytes": 1353,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -866,7 +862,7 @@
     {
       "attempts": 1,
       "bytes": 4494,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -894,7 +890,7 @@
     {
       "attempts": 1,
       "bytes": 1197,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -923,7 +919,7 @@
     {
       "attempts": 1,
       "bytes": 2571,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -950,7 +946,7 @@
     {
       "attempts": 1,
       "bytes": 1355,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -980,7 +976,7 @@
     {
       "attempts": 1,
       "bytes": 1186,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -1008,7 +1004,7 @@
     {
       "attempts": 1,
       "bytes": 1116,
-      "checked_at": "2026-12-17T07:19:09Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -1035,7 +1031,7 @@
     {
       "attempts": 1,
       "bytes": 616,
-      "checked_at": "2026-12-17T07:19:10Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -1060,7 +1056,7 @@
     {
       "attempts": 1,
       "bytes": 5451,
-      "checked_at": "2026-12-17T07:19:10Z",
+      "checked_at": "2026-12-18T06:36:37Z",
       "content_type": "text/plain; charset=utf-8",
       "core": true,
       "enabled": true,
@@ -1088,7 +1084,7 @@
     }
   ],
   "summary": {
-    "changed": 3,
+    "changed": 1,
     "failed": 0,
     "failed_core": 0,
     "gated": 0,
